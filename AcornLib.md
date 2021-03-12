@@ -1,4 +1,4 @@
-### **Module loading**
+# Module loading
 
 ### *LoadModule*
 ```Squirrel
@@ -27,7 +27,7 @@ bool LoadModules(...)
 
 The same as LoadModule, but takes any number of module names.
 
-### **Module unloading**
+# Module unloading
 
 ### *UnloadModule*
 ```Squirrel
@@ -47,7 +47,7 @@ bool UnloadModules(...)
 
 The same as UnloadModule, but takes any number of module names.
 
-### **Module refreshing**
+# Module refreshing
 
 ### *RefreshModule*
 ```Squirrel
@@ -65,7 +65,7 @@ bool RefreshModules(...)
 
 The same as RefreshModule, but takes any number of module names.
 
-### **Module existence**
+# Module existence
 
 ### *HasModule*
 ```Squirrel
