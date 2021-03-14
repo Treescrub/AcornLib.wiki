@@ -46,10 +46,9 @@ Registers a new tick function.
 
 If *scope* is provided, *func* will be copied and bound to *scope*.
 
-NOT CURRENTLY ACCURATE, FIX ME: Returns an ID that represents the registered tick function. Pass this ID to RemoveTickFunction to remove the tick function.
+Returns an ID that represents the registered tick function. Pass this ID to RemoveTickFunction to remove the tick function.
 
 ### RemoveTickFunction
-NOT CURRENTLY ACCURATE, FIX ME:
 ```Squirrel
 bool RemoveTickFunction(int id)
 ```
