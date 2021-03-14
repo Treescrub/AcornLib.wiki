@@ -26,6 +26,14 @@ Cancels the task that corresponds to the given ID.
 
 Returns true if the task exists and was successfully cancelled, false otherwise.
 
+### DoNextTick
+```Squirrel
+int DoNextTick(function func, table|array args)
+```
+Schedules a task to occur on the next tick.
+
+Returns the task ID.
+
 # Tick Functions
 
 Tick functions are functions that are called every game tick.
