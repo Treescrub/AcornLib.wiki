@@ -5,7 +5,7 @@ All function declarations follow the format:
 return_type functionName(arguments)
 ```
 
-Function arguments will describe the arguments they are passed
+Function callback arguments will describe the arguments they are passed
 ```Squirrel
 void SomeFunc(function funcArg(bool thing, string other_thing), array otherArg)
 ```
