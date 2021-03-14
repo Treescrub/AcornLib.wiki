@@ -1,6 +1,6 @@
 Welcome to the AcornLib wiki!
 
-All function declarations will follow the format:
+All function declarations follow the format:
 ```Squirrel
 return_type functionName(arguments)
 ```
