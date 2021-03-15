@@ -10,11 +10,13 @@ Function callback arguments will describe the arguments they are passed
 void SomeFunc(function funcArg(bool thing, string other_thing), array otherArg)
 ```
 
+### List of modules
+
 | Module | Description |
 | :-: |:--|
-| [Logger](https://github.com/Treescrub/AcornLib/wiki/Logger-Module) |  |
-| [Timing](https://github.com/Treescrub/AcornLib/wiki/Timing-Module) |  |
-| [Callbacks](https://github.com/Treescrub/AcornLib/wiki/Callbacks-Module) |  |
-| Constants |  |
-| [Chat Commands](https://github.com/Treescrub/AcornLib/wiki/Chat-Commands-Module) |  |
-| Exceptions |  |
+| [Logger](https://github.com/Treescrub/AcornLib/wiki/Logger-Module) | Smarter logging beyond printl |
+| [Timing](https://github.com/Treescrub/AcornLib/wiki/Timing-Module) | Execute functions in the future and have a function called every game tick |
+| [Callbacks](https://github.com/Treescrub/AcornLib/wiki/Callbacks-Module) | Register callbacks for player key presses |
+| [Constants](https://github.com/Treescrub/AcornLib/blob/master/constants.nut) | Tables with various constant values |
+| [Chat Commands](https://github.com/Treescrub/AcornLib/wiki/Chat-Commands-Module) | Create chat commands |
+| [Convars](https://github.com/Treescrub/AcornLib/wiki/Convars-Module) | Create custom convars and listen for changes in convars |
