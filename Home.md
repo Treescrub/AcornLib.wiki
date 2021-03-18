@@ -7,7 +7,7 @@ Welcome to the AcornLib wiki!
 | [Logger](https://github.com/Treescrub/AcornLib/wiki/Logger-Module) | Smarter logging beyond just printl |
 | [Timing](https://github.com/Treescrub/AcornLib/wiki/Timing-Module) | Execute functions in the future and have a function called every game tick |
 | [Callbacks](https://github.com/Treescrub/AcornLib/wiki/Callbacks-Module) | Register callbacks for player key presses |
-| [Constants](https://github.com/Treescrub/AcornLib/blob/master/constants.nut) | Tables with various constant values |
+| [Constants](https://github.com/Treescrub/AcornLib/blob/master/AcornLib/constants.nut) | Tables with various constant values |
 | [Chat Commands](https://github.com/Treescrub/AcornLib/wiki/Chat-Commands-Module) | Create chat commands |
 | [Convars](https://github.com/Treescrub/AcornLib/wiki/Convars-Module) | Create custom convars and listen for changes in convars |
 
