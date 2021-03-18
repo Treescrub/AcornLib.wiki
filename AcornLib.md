@@ -17,7 +17,7 @@ All module names are converted to lowercase when loaded, any access of modules b
 After a module has successfully loaded, you can access the module script table with:
 ```Squirrel
 AcornLib.module_name
-AcornLib[module_name]
+AcornLib["module_name"]
 ```
 
 ### LoadModules
