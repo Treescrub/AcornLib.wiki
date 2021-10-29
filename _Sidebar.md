@@ -1,6 +1,6 @@
 * [Home](https://github.com/Treescrub/AcornLib/wiki)
 * [AcornLib](https://github.com/Treescrub/AcornLib/wiki/AcornLib)
-* Modules
+* [Modules](https://github.com/Treescrub/AcornLib/wiki/Modules)
   * [Logger](https://github.com/Treescrub/AcornLib/wiki/Logger-Module)
   * [Timing](https://github.com/Treescrub/AcornLib/wiki/Timing-Module)
   * [Callbacks](https://github.com/Treescrub/AcornLib/wiki/Callbacks-Module)
